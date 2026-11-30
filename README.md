@@ -59,3 +59,6 @@ Run the test suite using `pytest`:
 ```bash
 pytest
 ```
+https://github.com/ukkanieshka-byte/kanieshka-upstartintern/blob/9cfa40e5bdb1b0c87715f0f64d1003b7af59b94c/taskcli.py
+https://github.com/ukkanieshka-byte/kanieshka-upstartintern/blob/9cfa40e5bdb1b0c87715f0f64d1003b7af59b94c/test_taskcli.py
+https://github.com/ukkanieshka-byte/kanieshka-upstartintern/blob/9cfa40e5bdb1b0c87715f0f64d1003b7af59b94c/pyproject.toml
